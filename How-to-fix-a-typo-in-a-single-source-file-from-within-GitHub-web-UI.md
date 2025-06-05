@@ -1,5 +1,5 @@
 # Note 
-First off, note that this method is only advised if you see typos on a single source file's page. If you want to fix typos on multiple source files/pages, you should probably instead follow [How to fix typos in multiple source files at once], which will show you how to fork and clone a repo locally so that you can bundle up all your fixes into a single commit.
+First off, note that this method is only advised if you see typos on a single source file's page. If you want to fix typos on multiple source files/pages, you should probably instead follow [TODO WRITE: How to fix typos in multiple source files at once], which will show you how to fork and clone a repo locally so that you can bundle up all your fixes into a single commit.
 
 # Steps
 1. Navigate to the source file's web page on GitHub, e.g., "https://github.com/talosgl/test-space/blob/main/README.md".
